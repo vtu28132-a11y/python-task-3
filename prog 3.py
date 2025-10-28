@@ -1,0 +1,7 @@
+import math
+print("Logarithm",math.log10(13))
+print("Power",math.pow(10,2))
+print("Floor",math.floor(10.25201))
+print("Ceil",math.ceil(10.25201))
+print("absolute", abs(-10.024))
+print("Factorial",math.factorial(5))
